@@ -1,0 +1,186 @@
+:root {
+	--himmel: #cfe3f7;
+	--creme: #f3dfb8;
+	--sand: #e4c48d;
+	--kakao: #2b170e;
+	--kakao-hell: #45281a;
+	--tief: #1d0f08;
+	--tinte: #24150d;
+	--doener: #a81f24;
+	--gold: #f0bd4a;
+	--schild: Bahnschrift, "DIN Alternate", "Franklin Gothic Medium", "Arial Narrow", sans-serif;
+	--text: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 58px; }
+body { margin: 0; background: var(--kakao); color: var(--creme); font: 1.0625rem/1.6 var(--text); }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, ol, ul, dl, dd, figure, blockquote { margin: 0; padding: 0; }
+h2, h3, .brand, .btn, dt, button { font-family: var(--schild); line-height: 1.1; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 5vw, 3.7rem); font-weight: 700; }
+h3 { font-size: 1.3rem; font-weight: 700; }
+p { max-width: 62ch; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.innen { width: min(1200px, 100% - 2.5rem); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 20; background: var(--creme); color: var(--tinte); padding: 0.6rem 1rem; }
+.skip:focus { top: 1rem; }
+
+/* ---- Kopfzeile ---- */
+.top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 1.5rem; height: 58px; padding: 0 clamp(1rem, 3vw, 2rem); background: var(--kakao); }
+.brand { display: flex; align-items: center; gap: 0.6rem; font-size: 1.35rem; font-weight: 700; text-decoration: none; }
+.brand img, .kette img, .slot img, h1 img { image-rendering: pixelated; }
+.top nav { display: flex; gap: 1.5rem; margin-left: auto; }
+.top nav a { text-decoration: none; padding: 0.35rem 0; }
+.top nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+
+/* Knopf wie ein Block: helle Oberkante, dunkle Unterkante */
+.btn { display: inline-block; padding: 0.9rem 1.5rem 1rem; background: var(--gold); color: var(--tinte); font-size: 1.25rem; font-weight: 700; text-decoration: none; box-shadow: inset 0 4px 0 #ffe09a, inset 0 -5px 0 #b57a1c; }
+.btn:hover { background: #ffd069; }
+.btn:active { box-shadow: inset 0 5px 0 #b57a1c; }
+.btn.small { font-size: 1rem; padding: 0.5rem 0.95rem 0.6rem; }
+
+.rail { position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 9; background: var(--kakao); color: var(--gold); padding: 0.4rem 0.75rem; font: 700 1.05rem/1.2 var(--schild); font-variant-numeric: tabular-nums; }
+
+/* ---- Anfang: der Schriftzug steht im Himmel ---- */
+.hero { display: flex; flex-direction: column; min-height: calc(100svh - 58px); }
+.himmelbild { position: relative; flex: 1; min-height: 420px; overflow: hidden; background: #8fb4fb; }
+.himmelbild > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.hero h1 { position: absolute; top: clamp(1.8rem, 7vh, 5rem); left: 50%; width: min(1130px, 74vw); transform: translateX(-50%); }
+.hero h1 img { width: 100%; }
+.ansage { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem clamp(2rem, 6vw, 6rem); padding: clamp(1.4rem, 3vh, 2.2rem) clamp(1.25rem, 5vw, 5rem); background: var(--kakao); }
+.ansage p { font-size: clamp(1.15rem, 1.7vw, 1.45rem); line-height: 1.45; max-width: 46ch; }
+.ansage div { flex: none; }
+.meta { display: block; margin-top: 0.6rem; font-size: 0.98rem; color: var(--sand); }
+
+/* ---- Orte, von oben nach unten ---- */
+.ort h2 { margin-bottom: 1.4rem; }
+.ort p + p { margin-top: 1.1rem; }
+.zwei { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.zwei.umgedreht { grid-template-columns: 6fr 5fr; }
+.zwei.oben { grid-template-columns: 1fr 1fr; align-items: start; }
+.umgedreht .text { order: 2; }
+.himmel { background: var(--himmel); color: #1d2b3d; padding: clamp(3.5rem, 9vw, 7rem) 0; }
+.dorf { background: var(--creme); color: var(--tinte); }
+.dorf .zwei { padding: clamp(3rem, 8vw, 6.5rem) 0; }
+.bruecke { background: #b9c0a6; color: #20261a; padding: clamp(3.5rem, 9vw, 7rem) 0 clamp(4rem, 10vw, 8rem); }
+.mine { background: var(--kakao); padding-bottom: clamp(3rem, 7vw, 5.5rem); }
+.band { width: 100%; height: min(86vh, 900px); object-fit: cover; }
+.spalten { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem clamp(2rem, 6vw, 5rem); padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+.spalten h2 { grid-column: 1 / -1; margin: 0; }
+.spalten p + p { margin-top: 0; }
+.paar { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+
+/* Figuren reden wie im Spiel: eine dunkle Chatzeile unter dem Bild */
+.figur > img { width: 100%; cursor: pointer; }
+.figur figcaption { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 1rem; min-height: 7.2rem; padding: 1rem 1.1rem 1.1rem; background: var(--tief); color: #fff; }
+.figur .spruch { font-size: 1.08rem; line-height: 1.45; }
+.figur .spruch b { color: var(--gold); }
+button { padding: 0.55rem 0.95rem 0.65rem; border: 0; background: var(--sand); color: var(--tinte); font-size: 1.02rem; font-weight: 700; cursor: pointer; box-shadow: inset 0 3px 0 #fbe6bd, inset 0 -4px 0 #a9854d; }
+button:hover { background: #f0d5a3; }
+button:active { box-shadow: inset 0 4px 0 #a9854d; }
+
+/* Tag und Abend: die Sonne ist der Griff */
+.tageszeit { --tag: 62%; position: relative; height: min(86vh, 900px); overflow: hidden; }
+.tageszeit img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tageszeit .abend { clip-path: inset(0 0 0 var(--tag)); }
+.sonne { position: absolute; top: 0; bottom: 0; left: var(--tag); width: 4px; margin-left: -2px; background: #fff6cf; pointer-events: none; }
+.sonne::after { content: ""; position: absolute; left: 50%; top: 14%; width: 58px; height: 58px; transform: translateX(-50%); background: #fffbe6; border: 9px solid #ffe65c; }
+.tageszeit input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.tageszeit:has(input:focus-visible) .sonne::after { outline: 4px solid var(--kakao); }
+
+/* ---- Der Boden zum Graben ---- */
+.boden { background: var(--tief); }
+.wand { position: relative; height: 392px; overflow: hidden; background: #2a160d url("bilder/textur_dark_nougat_bricks.png") 0 0 / 56px; image-rendering: pixelated; }
+.wand::before { content: ""; position: absolute; inset: 0; background: rgb(18 8 3 / 0.72); }
+.wand blockquote { position: absolute; left: 50%; top: 56%; width: min(900px, 100% - 2.5rem); transform: translate(-50%, -50%); font: 700 clamp(1.5rem, 3.6vw, 2.7rem)/1.2 var(--schild); text-align: center; color: var(--gold); }
+.wand cite { display: block; margin-top: 0.8rem; font: 1.05rem/1.4 var(--text); color: var(--creme); }
+#erde { position: absolute; left: 0; top: 0; image-rendering: pixelated; cursor: pointer; touch-action: pan-y; user-select: none; }
+#erde.hacke { cursor: url("bilder/zeiger_spitzhacke.png") 6 6, pointer; }
+.grabung { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 84px; padding: 1rem 0; }
+.grabung p { font-size: 1.15rem; }
+.grabung button { flex: none; }
+
+/* ---- Tauschkette ---- */
+.weg { background: var(--tief); padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+.lead { font-size: clamp(1.15rem, 1.8vw, 1.35rem); line-height: 1.5; }
+.weg .lead { margin: 1rem 0 2.8rem; }
+.kette { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr) 1.7fr; gap: 1.6rem; align-items: end; }
+.kette li { display: flex; flex-direction: column; }
+.kette img { width: 100%; max-width: 128px; margin-bottom: 1rem; }
+.kette .ziel img { max-width: 290px; }
+.kette strong { font: 700 1.2rem/1.2 var(--schild); color: var(--gold); }
+.kette span { min-height: 3.2em; }
+
+/* ---- Rucksack: Plätze wie im Inventar ---- */
+.rucksack { background: var(--kakao-hell); padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.slots { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem clamp(1.5rem, 3vw, 3rem); margin: 2.4rem 0 2.6rem; }
+.slots li { display: grid; grid-template-columns: 104px 1fr; gap: 1.1rem; align-items: center; }
+.slot { display: block; width: 104px; height: 104px; padding: 12px; background: var(--kakao); box-shadow: inset 5px 5px 0 var(--tief), inset -5px -5px 0 #6b432d; }
+.slots strong { font: 700 1.25rem/1.2 var(--schild); color: var(--gold); }
+.slots p { margin-top: 0.25rem; font-size: 1rem; line-height: 1.45; }
+
+/* ---- Installieren und Regeln ---- */
+.hell { background: var(--creme); color: var(--tinte); padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.schritte { list-style: none; counter-reset: s; display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem clamp(2rem, 5vw, 4rem); margin-top: 2.4rem; }
+.schritte li { counter-increment: s; display: grid; grid-template-columns: 3.4rem 1fr; }
+.schritte li::before { content: counter(s); grid-row: 1 / 3; font: 700 2.8rem/1 var(--schild); color: var(--doener); }
+.schritte p { margin-top: 0.4rem; }
+code, kbd { font-family: Consolas, "Cascadia Mono", Menlo, monospace; font-size: 0.93em; background: #fff3d8; padding: 0.08em 0.35em; overflow-wrap: anywhere; }
+.kasten { display: flex; justify-content: space-between; align-items: center; gap: 2rem; margin-top: 3rem; padding: 1.8rem; background: var(--kakao); color: var(--creme); }
+.kasten p { margin-top: 0.4rem; }
+.kasten .btn { flex: none; }
+.regeln { background: var(--sand); }
+.regeln h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); margin-bottom: 1.3rem; }
+.regeln p + p { margin-top: 1rem; }
+.liste { padding-left: 1.6rem; }
+.liste li { padding-left: 0.4rem; margin-bottom: 0.8rem; }
+.liste li::marker { font: 700 1.15rem var(--schild); color: var(--doener); }
+.klein { margin-top: 1.4rem; font-size: 0.98rem; }
+
+/* ---- Team und Fuß ---- */
+.team { background: var(--kakao); padding: clamp(3rem, 7vw, 5rem) 0; }
+.team dl { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 1.5rem clamp(2rem, 7vw, 5.5rem); margin-top: 1.8rem; }
+.team dt { color: var(--gold); font-size: 1.05rem; margin-bottom: 0.3rem; }
+.team dd { font-size: 1.25rem; }
+footer { padding: 5rem 0 4.5rem; background: #0f0704 url("bilder/textur_dark_nougat_bricks.png") 0 0 / 48px repeat-x; image-rendering: pixelated; font-size: 0.95rem; color: var(--sand); }
+footer p + p { margin-top: 0.4rem; }
+
+@media (max-width: 900px) {
+	.zwei, .zwei.umgedreht, .zwei.oben, .spalten, .schritte, .paar { grid-template-columns: 1fr; }
+	.umgedreht .text { order: 0; }
+	.slots { grid-template-columns: 1fr 1fr; }
+	.kette { grid-template-columns: 1fr; gap: 1.2rem; }
+	.kette li { display: grid; grid-template-columns: 84px 1fr; column-gap: 1.2rem; align-items: center; }
+	.kette img, .kette .ziel img { grid-row: 1 / 3; margin: 0; max-width: 84px; }
+	.kette strong { align-self: end; }
+	.kette span { min-height: 0; align-self: start; }
+	.ansage, .kasten { flex-direction: column; align-items: flex-start; }
+	.team dl { grid-template-columns: 1fr; }
+	.tageszeit, .band { height: 62vh; }
+}
+
+@media (max-width: 640px) {
+	html { scroll-padding-top: 98px; }
+	.top { height: auto; gap: 0.3rem 1rem; flex-wrap: wrap; padding: 0.6rem 1.25rem; }
+	.top nav { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: 0.5rem; }
+	.btn.small { margin-left: auto; }
+	.hero { min-height: calc(100svh - 98px); }
+	.himmelbild { min-height: 300px; }
+	.hero h1 { width: 86vw; top: 1.6rem; }
+	.slots { grid-template-columns: 1fr; gap: 1.3rem; }
+	.slots li, .slot { grid-template-columns: 84px 1fr; }
+	.slot { width: 84px; height: 84px; padding: 10px; }
+	.wand { height: 308px; }
+	.figur figcaption { grid-template-columns: 1fr; min-height: 10.5rem; }
+	.figur button { justify-self: start; align-self: end; }
+	.sonne::after { width: 46px; height: 46px; border-width: 7px; }
+	.grabung { align-items: flex-start; flex-direction: column; min-height: 118px; }
+	.rail { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+}

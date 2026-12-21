@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nougat · Minecraft-Mod mit Engeln, Döner und einem Baron</title>
+<meta name="description" content="Nougat ist eine kostenlose Fabric-Mod für Minecraft 26.3: Himmelsinseln voller Engel, Dönerläden in den Dörfern und eine Nougat-Mine mit einem Baron ganz unten.">
+<meta property="og:title" content="Nougat, eine Minecraft-Mod">
+<meta property="og:description" content="Oben wohnen Engel, im Dorf dreht sich der Döner, und ganz unten sitzt ein Baron auf seinem Thron.">
+<meta property="og:image" content="https://chromefragssmp.github.io/nougat/bilder/himmel_tag.jpg">
+<meta property="og:url" content="https://chromefragssmp.github.io/nougat/">
+<link rel="icon" href="bilder/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="top">
+	<a class="brand" href="#start"><img src="bilder/icon.png" alt="" width="32" height="32"> Nougat</a>
+	<nav aria-label="Seite">
+		<a href="#welt">Die Welt</a>
+		<a href="#installieren">Installieren</a>
+		<a href="#regeln">Regeln</a>
+		<a href="#team">Team</a>
+	</nav>
+	<a class="btn small" href="download/nougat-1.3.0.jar" download>Download</a>
+</header>
+
+<div class="rail" aria-hidden="true"><span id="hoehe">Y 150</span></div>
+
+<main id="inhalt">
+	<section class="hero" id="start" data-y="165">
+		<div class="himmelbild">
+			<script>
+				// Auf den Inseln ist es so spät wie beim Besucher
+				(() => {
+					const stunde = new Date().getHours();
+					const zeit = stunde >= 7 && stunde < 18 ? 'tag' : 'abend';
+					document.currentScript.insertAdjacentHTML('afterend', '<img src="bilder/himmel_' + zeit + '.jpg" alt="Schwebende Inseln mit Tempeln und Kirschbäumen über dem Meer" width="2560" height="1440">');
+				})();
+			</script>
+			<noscript><img src="bilder/himmel_tag.jpg" alt="Schwebende Inseln mit Tempeln und Kirschbäumen über dem Meer" width="2560" height="1440"></noscript>
+			<h1><img src="bilder/schriftzug.png" alt="Nougat" width="1130" height="234"></h1>
+		</div>
+		<div class="ansage">
+			<p>Oben wohnen Engel. Im Dorf dreht sich der Döner. Und ganz unten sitzt ein Baron auf seinem Thron und will nicht über den Himmel reden.</p>
+			<div>
+				<a class="btn" href="download/nougat-1.3.0.jar" download>Nougat 1.3.0 herunterladen</a>
+				<span class="meta">Minecraft Java 26.3, Fabric, kostenlos</span>
+			</div>
+		</div>
+	</section>
+
+	<section class="ort himmel" id="welt" data-y="133">
+		<div class="innen zwei">
+			<div class="text">
+				<h2>Die Himmelsinseln</h2>
+				<p>Sehr selten hängt eine ganze Inselgruppe am Himmel, mit Tempel, Kirschhain und einem Garten voller Glitzerkraut. Vom Boden führt eine Wolkentreppe hinauf.</p>
+				<p>Die Engel dort sind freundlich. Wer eine von ihnen angreift, bekommt es mit allen zu tun, und sie haben Lichtschwerter.</p>
+			</div>
+			<figure class="figur" data-wer="engel">
+				<img src="bilder/engel.jpg" alt="Ein Engel mit weißen Flügeln und Heiligenschein" width="1080" height="1080" loading="lazy">
+				<figcaption>
+					<p class="spruch" aria-live="polite"><b>Engel:</b> <span>Der Nougat in euren Bergen? Uns ist vor langer Zeit ein Kessel umgekippt. Das bleibt bitte unter uns.</span></p>
+					<button type="button">Ansprechen</button>
+				</figcaption>
+			</figure>
+		</div>
+	</section>
+
+	<section class="ort dorf" data-y="70">
+		<div class="tageszeit">
+			<img src="bilder/dorf_tag.jpg" alt="Dönerladen mit rot-weißer Markise und riesigem Drehspieß auf dem Dach, am Tag" width="1920" height="1080" loading="lazy">
+			<img class="abend" src="bilder/dorf_abend.jpg" alt="Derselbe Dönerladen im Sonnenuntergang" width="1920" height="1080" loading="lazy">
+			<span class="sonne" aria-hidden="true"></span>
+			<input type="range" min="0" max="100" value="62" step="0.5" aria-label="Zwischen Tag und Abend verschieben">
+		</div>
+		<div class="innen zwei">
+			<div class="text">
+				<h2>Der Dönerladen im Dorf</h2>
+				<p>Fast jedes Dorf hat jetzt einen. Der Dönermeister verkauft Döner, Dürüm und Nougat-Baklava, und mit etwas Geduld auch einen eigenen Drehspieß für zu Hause.</p>
+				<p>Oben im Hinterzimmer wartet ein Händler mit Sonnenbrille. Er nimmt keine Smaragde, nur Spielchips. Sein Leibwächter Dimitri steht daneben und mag keinen Stress.</p>
+			</div>
+			<figure class="figur" data-wer="haendler">
+				<img src="bilder/hinterzimmer.jpg" alt="Der Händler im Hinterzimmer, hinter ihm sein Leibwächter Dimitri" width="1440" height="1080" loading="lazy">
+				<figcaption>
+					<p class="spruch" aria-live="polite"><b>Händler:</b> <span>Psst … komm rein. Bei mir zahlt man mit Spielchips.</span></p>
+					<button type="button">Ansprechen</button>
+				</figcaption>
+			</figure>
+		</div>
+	</section>
+
+	<section class="ort bruecke" data-y="64">
+		<div class="innen zwei umgedreht">
+			<div class="text">
+				<h2>Der Mann unter der Brücke</h2>
+				<p>Über manche Täler führt eine alte Brücke. Darunter brennt ein Lagerfeuer, und jemand malt dort Engel, als hätte er sie persönlich gekannt.</p>
+				<p>Sechs Bücher sind in der Welt versteckt. Wer sie alle liest, versteht, wie alles zusammenhängt.</p>
+			</div>
+			<figure class="figur" data-wer="mann">
+				<img src="bilder/bruecke.jpg" alt="Ein Mann mit Glatze und rotem Schal in seinem Lager unter einer Steinbrücke" width="1440" height="1080" loading="lazy">
+				<figcaption>
+					<p class="spruch" aria-live="polite"><b>Obdachloser:</b> <span>Haste Glitzerstaub? Ich hab was Himmlisches dafür.</span></p>
+					<button type="button">Ansprechen</button>
+				</figcaption>
+			</figure>
+		</div>
+	</section>
+
+	<section class="boden" data-y="62">
+		<div class="wand">
+			<blockquote>„Also grabe ich. Unten gibt es keinen Himmel. Je tiefer, desto besser.“<cite>Aus dem Grubenbuch des Barons</cite></blockquote>
+			<canvas id="erde" aria-hidden="true"></canvas>
+		</div>
+		<div class="innen grabung">
+			<p id="fund" aria-live="polite">Hier unten liegt Nougat. Und noch etwas. Klick auf den Boden und grab.</p>
+			<button type="button" id="zu" hidden>Wieder zuschütten</button>
+		</div>
+	</section>
+
+	<section class="ort mine" data-y="20">
+		<img class="band" src="bilder/baron.jpg" alt="Der Nougatbaron in seinem Thronsaal tief in der Mine" width="1920" height="1080" loading="lazy">
+		<div class="innen spalten">
+			<h2>Die Nougat-Mine</h2>
+			<p>Der Eingang ist ein Haus aus Nougatziegeln. Mehrere Stockwerke darunter graben Hauer nach Nougat, und Sprengmeister werfen mit klebrigen Bomben. Je tiefer, desto besser die Kisten.</p>
+			<p>Im untersten Saal sitzt der Nougatbaron. Wer ihn besiegt, bekommt seine Spitzhacke. Sie baut neun Blöcke auf einmal ab.</p>
+		</div>
+		<div class="innen paar">
+			<img src="bilder/mine_lager.jpg" alt="Sprenglager mit TNT, Fässern und einem Sprengmeister" width="1920" height="1080" loading="lazy">
+			<img src="bilder/mine_kantine.jpg" alt="Kantine der Hauer mit Kuchen auf dem Tisch" width="1920" height="1080" loading="lazy">
+		</div>
+	</section>
+
+	<section class="weg" data-y="-2">
+		<div class="innen">
+			<h2>Der Weg zum Döner-Messerkolben</h2>
+			<p class="lead">Schwert und Streitkolben in einer Waffe, und man kann sie nicht herstellen. Es gibt nur diesen einen Weg.</p>
+			<ol class="kette">
+				<li><img src="bilder/item_bluete.png" alt="" width="256" height="256"><strong>Glitzerblüte</strong><span>Wächst im Garten der Engel</span></li>
+				<li><img src="bilder/item_glitzerstaub.png" alt="" width="266" height="266"><strong>Glitzerstaub</strong><span>Entsteht im Braustand</span></li>
+				<li><img src="bilder/item_portraet.png" alt="" width="266" height="266"><strong>Feder oder Porträt</strong><span>Tauscht der Mann unter der Brücke</span></li>
+				<li><img src="bilder/item_chip.png" alt="" width="266" height="266"><strong>Spielchips</strong><span>Gibt es beim Händler im Hinterzimmer</span></li>
+				<li class="ziel"><img src="bilder/item_messerkolben.png" alt="" width="266" height="266"><strong>Döner-Messerkolben</strong><span>Verkauft er, wenn genug Chips da sind</span></li>
+			</ol>
+		</div>
+	</section>
+
+	<section class="rucksack" data-y="-15">
+		<div class="innen">
+			<h2>Was du einpacken kannst</h2>
+			<ul class="slots">
+				<li><span class="slot"><img src="bilder/item_nougat.png" alt="" width="266" height="266" loading="lazy"></span><div><strong>Nougat</strong><p>Füllt 1½ Keulen. Danach rennst du 5 Sekunden schneller.</p></div></li>
+				<li><span class="slot"><img src="bilder/item_doener.png" alt="" width="266" height="266" loading="lazy"></span><div><strong>Döner</strong><p>Füllt 5 Keulen und macht dich 15 Sekunden stärker.</p></div></li>
+				<li><span class="slot"><img src="bilder/item_dueruem.png" alt="" width="266" height="266" loading="lazy"></span><div><strong>Dürüm</strong><p>Füllt 3½ Keulen, dafür hält die Stärke eine ganze Minute.</p></div></li>
+				<li><span class="slot"><img src="bilder/item_baklava.png" alt="" width="266" height="266" loading="lazy"></span><div><strong>Nougat-Baklava</strong><p>Füllt 3 Keulen. Passt immer rein, auch wenn du satt bist.</p></div></li>
+				<li><span class="slot"><img src="bilder/item_bombe.png" alt="" width="266" height="266" loading="lazy"></span><div><strong>Nougatbombe</strong><p>Zum Werfen. Aus Schwarzpulver, Nougat und Rohnougat werden vier Stück.</p></div></li>
+				<li><span class="slot"><img src="bilder/item_spitzhacke.png" alt="" width="266" height="266" loading="lazy"></span><div><strong>Nougatspitzhacke</strong><p>Baut drei mal drei Blöcke auf einmal ab. Gibt es nur beim Baron.</p></div></li>
+			</ul>
+			<p>Dazu kommen 21 Baublöcke aus Nougat und 24 Erfolge, die dir den Weg zeigen.</p>
+		</div>
+	</section>
+
+	<section class="hell" id="installieren" data-y="-35">
+		<div class="innen">
+			<h2>So installierst du Nougat</h2>
+			<ol class="schritte">
+				<li><h3>Fabric installieren</h3><p>Lade den <a href="https://fabricmc.net/use/installer/">Fabric-Installer</a> und wähle Minecraft 26.3 aus.</p></li>
+				<li><h3>Fabric API holen</h3><p>Lade die <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> für 26.3. Ohne sie startet die Mod nicht.</p></li>
+				<li><h3>Beide Dateien in den Mods-Ordner</h3><p>Drücke <kbd>Windows</kbd> + <kbd>R</kbd>, gib <code>%appdata%\.minecraft\mods</code> ein und lege die Fabric API und <code>nougat-1.3.0.jar</code> dort hinein.</p></li>
+				<li><h3>Spiel starten</h3><p>Wähle im Launcher das Fabric-Profil. In einer neuen Welt findest du alles, in einer alten nur in Gebieten, die noch niemand betreten hat.</p></li>
+			</ol>
+			<div class="kasten">
+				<div>
+					<h3>Auf einem Server</h3>
+					<p>Die Mod und die Fabric API müssen auf den Server und zu allen, die mitspielen, und zwar in derselben Version. Der Server braucht Java 25.</p>
+				</div>
+				<a class="btn" href="download/nougat-1.3.0.jar" download>Nougat 1.3.0 herunterladen</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="hell regeln" id="regeln" data-y="-54">
+		<div class="innen zwei oben">
+			<div>
+				<h2>Regeln auf dem Server</h2>
+				<ol class="liste">
+					<li><strong>Sei nett.</strong> Keine Beleidigungen, kein Mobbing, kein Spam.</li>
+					<li><strong>Lass Fremdes in Ruhe.</strong> Nicht klauen und nichts zerstören, was andere gebaut haben.</li>
+					<li><strong>Spiel ehrlich.</strong> Keine Cheats, kein X-Ray, keine Makros.</li>
+					<li><strong>Melde Fehler.</strong> Wer einen Bug ausnutzt, verliert, was er damit bekommen hat.</li>
+					<li><strong>Der Dönerladen gehört allen.</strong> Er bleibt stehen, und der Dönermeister bleibt am Leben.</li>
+					<li><strong>Admins haben das letzte Wort.</strong> Wenn du etwas unfair findest, sprich sie in Ruhe an.</li>
+				</ol>
+				<p class="klein">Damit sich Schäden reparieren lassen, speichert der Server 14 Tage lang, wer Blöcke setzt oder abbaut und Kisten öffnet.</p>
+			</div>
+			<div>
+				<h2>Regeln für die Mod</h2>
+				<p>Nougat steht unter der <a href="LICENSE.txt">MIT-Lizenz</a>. Du darfst die Mod kostenlos benutzen, weitergeben, in Modpacks packen und verändern.</p>
+				<p>Eine Sache ist Pflicht: <strong>Die Namen aus dem Team müssen immer dabeistehen.</strong></p>
+			</div>
+		</div>
+	</section>
+
+	<section class="team" id="team" data-y="-64">
+		<div class="innen">
+			<h2>Wer dahintersteckt</h2>
+			<dl>
+				<div><dt>Autor</dt><dd>ChromeFrags</dd></div>
+				<div><dt>Co-Autoren</dt><dd>Claude Opus 5.5 und Pius</dd></div>
+				<div><dt>Mitwirkende</dt><dd>Luis, David und Finn</dd></div>
+			</dl>
+		</div>
+	</section>
+</main>
+
+<footer>
+	<div class="innen">
+		<p>Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.</p>
+		<p>Diese Seite setzt keine Cookies und zählt keine Besucher.</p>
+	</div>
+</footer>
+<script src="nougat.js"></script>
+</body>
+</html>
