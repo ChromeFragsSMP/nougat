@@ -59,6 +59,17 @@
 			['Händler', 'Du hast mich nie gesehen, verstanden?'],
 			['Händler', 'Psst … komm rein. Bei mir zahlt man mit Spielchips.'],
 		],
+		burger: [
+			['Kassenkraft', 'Pommes dazu? Pommes gehen immer.'],
+			['Burgerkoch', 'Drei Minuten zwanzig. Keine Sekunde länger. Pommes sind Präzision.'],
+			['Kassenkraft', 'Creeper bitte am Drive-in bestellen. Hausordnung.'],
+			['Burgerkoch', 'Nachts kommen Leute in Anzügen durch meine Küche. Die bestellen nie was.'],
+			['Kassenkraft', 'Hinten im Lager? Da sind nur Kartoffeln. Und Musik. Aber hauptsächlich Kartoffeln.'],
+			['Türsteher', 'Du siehst nichts. Ich sehe nichts. Die Tür da siehst du auch nicht.'],
+			['Türsteher', 'Dimitri vom Dönerladen? Mein Cousin. Der ist der Nette.'],
+			['Kassenkraft', 'Der Dönermeister im Dorf sagt, wir wären keine Konkurrenz. Er sagt es sehr oft.'],
+			['Kassenkraft', 'Ein Lächeln kostet nichts. Der Burger schon.'],
+		],
 		mann: [
 			['Obdachloser', 'Ich bin da oben aufgewachsen, weißt du? Bei den Engeln, auf einer Himmelsinsel.'],
 			['Obdachloser', 'Nur fliegen hab ich nie gelernt.'],

@@ -148,6 +148,12 @@ code, kbd { font-family: Consolas, "Cascadia Mono", Menlo, monospace; font-size:
 footer { padding: 5rem 0 4.5rem; background: #0f0704 url("bilder/textur_dark_nougat_bricks.png") 0 0 / 48px repeat-x; image-rendering: pixelated; font-size: 0.95rem; color: var(--sand); }
 footer p + p { margin-top: 0.4rem; }
 
+/* ---- Burger-Restaurant: Ketchup-Rot, darunter das Kasino ---- */
+.burger { background: #5c1512; color: #fbe9d0; }
+.burger .zwei { padding: clamp(3rem, 8vw, 6.5rem) 0; }
+.neu { display: inline-block; margin-bottom: 1rem; padding: 0.3rem 0.7rem 0.35rem; background: var(--gold); color: var(--tinte); font: 700 1rem/1.1 var(--schild); }
+.ort .neu + h2 { margin-top: 0; }
+
 @media (max-width: 900px) {
 	.zwei, .zwei.umgedreht, .zwei.oben, .spalten, .schritte, .paar { grid-template-columns: 1fr; }
 	.umgedreht .text { order: 0; }
